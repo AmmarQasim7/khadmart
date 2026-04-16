@@ -1,0 +1,6 @@
+@KhadMart.API_HostAddress = http://localhost:5054
+
+GET {{KhadMart.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

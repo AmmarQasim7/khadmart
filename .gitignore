@@ -1,0 +1,25 @@
+# ---- .NET build folders ----
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+
+# ---- Angular build folders ----
+node_modules/
+dist/
+.tmp/
+
+# ---- Logs & temp ----
+*.log
+*.tmp
+*.cache
+
+# ---- VS/IDE specific ----
+.vscode/
+*.user
+*.suo
+
+# ---- OS specific ----
+Thumbs.db
+.DS_Store

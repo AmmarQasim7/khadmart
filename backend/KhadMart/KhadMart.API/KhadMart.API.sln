@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35806.99 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KhadMart.API", "KhadMart.API.csproj", "{8D5179AB-C677-4C23-AF5F-80A4ADC30CEF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8D5179AB-C677-4C23-AF5F-80A4ADC30CEF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8D5179AB-C677-4C23-AF5F-80A4ADC30CEF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8D5179AB-C677-4C23-AF5F-80A4ADC30CEF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8D5179AB-C677-4C23-AF5F-80A4ADC30CEF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6C031E91-3844-448C-8884-34CD84BE04A7}
+	EndGlobalSection
+EndGlobal

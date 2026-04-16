@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "KAmk6/KSY9tnCs35hudz2RpawoouXEZpwldjIVx1y0k=",
+  "Source": "KhadMart.API",
+  "BasePath": "_content/KhadMart.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
